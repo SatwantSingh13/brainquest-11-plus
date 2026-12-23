@@ -1,0 +1,179 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BrainQuest draft question candidates",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "subject",
+      "topic",
+      "subtopic",
+      "difficulty",
+      "question",
+      "options",
+      "correct",
+      "explanation",
+      "source",
+      "licence"
+    ],
+    "properties": {
+      "id": {
+        "type": "string",
+        "minLength": 1,
+        "maxLength": 64
+      },
+      "subject": {
+        "enum": [
+          "English",
+          "Verbal Reasoning",
+          "Mathematics",
+          "Non-verbal Reasoning"
+        ]
+      },
+      "topic": {
+        "type": "string",
+        "minLength": 1
+      },
+      "subtopic": {
+        "type": "string",
+        "minLength": 1
+      },
+      "difficulty": {
+        "enum": [
+          "Easy",
+          "Medium",
+          "Hard"
+        ]
+      },
+      "type": {
+        "const": "multiple-choice"
+      },
+      "question": {
+        "type": "string",
+        "minLength": 1
+      },
+      "options": {
+        "type": "array",
+        "minItems": 4,
+        "maxItems": 5,
+        "uniqueItems": true,
+        "items": {
+          "type": "string",
+          "minLength": 1
+        }
+      },
+      "correct": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 4
+      },
+      "explanation": {
+        "type": "string",
+        "minLength": 1
+      },
+      "hint": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "expectedSeconds": {
+        "type": "integer",
+        "minimum": 1,
+        "maximum": 3600
+      },
+      "passage": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "diagram": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "optionDiagrams": {
+        "type": [
+          "array",
+          "null"
+        ],
+        "items": {
+          "type": "string"
+        },
+        "minItems": 4,
+        "maxItems": 5
+      },
+      "source": {
+        "type": "string",
+        "minLength": 1
+      },
+      "licence": {
+        "type": "string",
+        "minLength": 1
+      },
+      "validation": {
+        "const": "draft"
+      },
+      "version": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "createdAt": {
+        "type": "string",
+        "format": "date-time"
+      },
+      "updatedAt": {
+        "type": "string",
+        "format": "date-time"
+      },
+      "passageId": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "passageTitle": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "answerCheck": {
+        "enum": [
+          "rule_verified",
+          "human_review_required"
+        ]
+      },
+      "reviewStatus": {
+        "const": "pending"
+      },
+      "reservedDay": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "minimum": 1,
+        "maximum": 15
+      },
+      "reservedSection": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "minimum": 0,
+        "maximum": 3
+      },
+      "reservedOrder": {
+        "type": [
+          "integer",
+          "null"
+        ],
+        "minimum": 0,
+        "maximum": 29
+      }
+    }
+  }
+}

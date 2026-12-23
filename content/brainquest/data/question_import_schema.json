@@ -1,0 +1,158 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "BrainQuest question bank v1",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "required": [
+      "id",
+      "subject_code",
+      "subject",
+      "topic",
+      "subtopic",
+      "difficulty",
+      "question_type",
+      "question",
+      "options",
+      "correct_option_index",
+      "answer",
+      "explanation",
+      "expected_time_seconds",
+      "reading_passage_id",
+      "diagram_svg",
+      "option_diagrams_svg",
+      "source_type",
+      "source_id",
+      "license_status",
+      "content_version",
+      "validation_status",
+      "verification_method",
+      "review_status",
+      "verification_rule",
+      "verification_parameters"
+    ],
+    "additionalProperties": false,
+    "properties": {
+      "id": {
+        "type": "string"
+      },
+      "subject_code": {
+        "type": "string",
+        "enum": [
+          "MAT",
+          "ENG",
+          "VR",
+          "NVR"
+        ]
+      },
+      "subject": {
+        "type": "string"
+      },
+      "topic": {
+        "type": "string"
+      },
+      "subtopic": {
+        "type": "string"
+      },
+      "difficulty": {
+        "type": "string",
+        "enum": [
+          "easy",
+          "medium",
+          "hard"
+        ]
+      },
+      "question_type": {
+        "type": "string"
+      },
+      "question": {
+        "type": "string"
+      },
+      "options": {
+        "type": "array",
+        "items": {
+          "type": "string"
+        },
+        "minItems": 5,
+        "maxItems": 5,
+        "uniqueItems": true
+      },
+      "correct_option_index": {
+        "type": "integer",
+        "minimum": 0,
+        "maximum": 4
+      },
+      "answer": {
+        "type": "string"
+      },
+      "explanation": {
+        "type": "string"
+      },
+      "expected_time_seconds": {
+        "type": "integer",
+        "minimum": 1
+      },
+      "reading_passage_id": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "diagram_svg": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "option_diagrams_svg": {
+        "type": [
+          "array",
+          "null"
+        ],
+        "items": {
+          "type": "string"
+        },
+        "minItems": 5,
+        "maxItems": 5
+      },
+      "source_type": {
+        "type": "string"
+      },
+      "source_id": {
+        "type": "string"
+      },
+      "license_status": {
+        "type": "string"
+      },
+      "content_version": {
+        "type": "integer"
+      },
+      "validation_status": {
+        "type": "string",
+        "enum": [
+          "draft",
+          "approved",
+          "rejected"
+        ]
+      },
+      "verification_method": {
+        "type": "string"
+      },
+      "review_status": {
+        "type": "string"
+      },
+      "verification_rule": {
+        "type": [
+          "string",
+          "null"
+        ]
+      },
+      "verification_parameters": {
+        "type": [
+          "array",
+          "object"
+        ]
+      }
+    }
+  }
+}

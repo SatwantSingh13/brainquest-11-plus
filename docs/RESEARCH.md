@@ -1,0 +1,8 @@
+# Exam format research and provenance
+Reviewed 22 December 2026:
+- West Midlands Grammar Schools, The Entrance Test: https://westmidlandsgrammarschools.co.uk/the-entrance-test — GL Assessment, two papers about 50–60 minutes, timed English comprehension, verbal reasoning, mathematics and non-verbal/spatial sections, multiple-choice, weighting English+VR 50%, maths 25%, NVR 25%. Official scores age-standardised.
+- GL Assessment free familiarisation: https://11plus.gl-assessment.co.uk/pages/free-materials — the actual local test length and timings may differ. Use official samples externally; free download does not grant redistribution rights.
+- West Midlands Grammar Schools preparation: https://westmidlandsgrammarschools.co.uk/preparing-for-the-test — links to familiarisation guides. No claim that this project is endorsed.
+- Historic 2021 entry guide for Shropshire, Walsall and Wolverhampton group: https://www.nghs.org.uk/assets/Managed/FilesPages/287-entrance-test/Shropshire-Group-Familiarisation-Booklet-2021-Entry.pdf — historic CEM format, not the current West Midlands GL specification.
+- 2023 West Midlands admissions FAQ: https://www.nghs.org.uk/assets/Admissions/Admissions-FAQ-2023-FINAL.pdf — historic GL guidance.
+No official paper questions have been reproduced. Comprehensive year-by-year 2017–2026 source audit remains pending; verified evidence is limited to the listed historical and current materials. The user's 20/30/25/25 question and 20/30/30/20 minute allocations plus 5 minute instruction periods are practice design choices, not verified official counts or exact timings. The app makes no admission predictions.

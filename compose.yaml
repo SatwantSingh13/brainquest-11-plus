@@ -1,0 +1,31 @@
+services:
+  postgres:
+    image: postgres:17
+    environment:
+      POSTGRES_DB: brainquest
+      POSTGRES_USER: brainquest
+      POSTGRES_PASSWORD: ${POSTGRES_PASSWORD:?Set POSTGRES_PASSWORD in .env}
+    volumes:
+      - data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U brainquest -d brainquest"]
+      interval: 5s
+      timeout: 5s
+      retries: 12
+  api:
+    build: ./backend/BrainQuest.Api
+    environment:
+      ASPNETCORE_ENVIRONMENT: Development
+      ConnectionStrings__Quest: Host=postgres;Port=5432;Database=brainquest;Username=brainquest;Password=${POSTGRES_PASSWORD}
+      Database__EnsureCreated: "true"
+    depends_on:
+      postgres:
+        condition: service_healthy
+  web:
+    build: .
+    ports:
+      - "127.0.0.1:8080:80"
+    depends_on:
+      - api
+volumes:
+  data:
